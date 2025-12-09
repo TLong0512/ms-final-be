@@ -1,0 +1,12 @@
+D:\work-space\dotNet\fresher\MISA.Employee\MISA.Core\bin\Debug\net8.0\MISA.Core.deps.json
+D:\work-space\dotNet\fresher\MISA.Employee\MISA.Core\bin\Debug\net8.0\MISA.Core.dll
+D:\work-space\dotNet\fresher\MISA.Employee\MISA.Core\bin\Debug\net8.0\MISA.Core.pdb
+D:\work-space\dotNet\fresher\MISA.Employee\MISA.Core\obj\Debug\net8.0\MISA.Core.csproj.AssemblyReference.cache
+D:\work-space\dotNet\fresher\MISA.Employee\MISA.Core\obj\Debug\net8.0\MISA.Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\work-space\dotNet\fresher\MISA.Employee\MISA.Core\obj\Debug\net8.0\MISA.Core.AssemblyInfoInputs.cache
+D:\work-space\dotNet\fresher\MISA.Employee\MISA.Core\obj\Debug\net8.0\MISA.Core.AssemblyInfo.cs
+D:\work-space\dotNet\fresher\MISA.Employee\MISA.Core\obj\Debug\net8.0\MISA.Core.csproj.CoreCompileInputs.cache
+D:\work-space\dotNet\fresher\MISA.Employee\MISA.Core\obj\Debug\net8.0\MISA.Core.dll
+D:\work-space\dotNet\fresher\MISA.Employee\MISA.Core\obj\Debug\net8.0\refint\MISA.Core.dll
+D:\work-space\dotNet\fresher\MISA.Employee\MISA.Core\obj\Debug\net8.0\MISA.Core.pdb
+D:\work-space\dotNet\fresher\MISA.Employee\MISA.Core\obj\Debug\net8.0\ref\MISA.Core.dll

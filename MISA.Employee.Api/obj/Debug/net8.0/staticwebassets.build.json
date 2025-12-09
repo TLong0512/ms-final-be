@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "fJflYpE+HFD2YtipuJAK0Ofi/LaObugRiWMYrWSpkQ0=",
+  "Source": "MISA.EmployeeManagementSystem.Api",
+  "BasePath": "_content/MISA.EmployeeManagementSystem.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
